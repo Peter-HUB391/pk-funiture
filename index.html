@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PK Furniture | Best Deals in Kenya</title>
+    <style>
+        :root {
+            --primary: #1a1a1a;
+            --accent: #b8860b; 
+            --light: #f9f9f9;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Arial, sans-serif; }
+        
+        body { line-height: 1.6; color: #333; background-color: var(--light); }
+
+        header {
+            background: var(--white);
+            color: var(--primary);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo { font-size: 1.6rem; font-weight: 800; color: var(--accent); }
+
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 25px; }
+        nav ul li a { color: var(--primary); text-decoration: none; font-weight: 500; transition: 0.3s; }
+        nav ul li a:hover { color: var(--accent); }
+
+        .hero {
+            height: 50vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; text-transform: uppercase; }
+
+        .section { padding: 60px 5%; text-align: center; }
+        .section h2 { margin-bottom: 40px; font-size: 2.2rem; border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 10px; }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 15px;
+            border: 1px solid #eee;
+            transition: 0.3s;
+            text-align: left;
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 220px; object-fit: cover; margin-bottom: 15px; border-radius: 4px; }
+        .card h3 { font-size: 1.1rem; margin-bottom: 8px; color: #444; }
+        .card .price { color: var(--accent); font-weight: 700; font-size: 1.3rem; display: block; margin-bottom: 15px; }
+        
+        .buy-link {
+            text-decoration: none;
+            color: var(--white);
+            background: var(--primary);
+            padding: 10px 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: block;
+            text-align: center;
+            transition: 0.3s;
+        }
+        .buy-link:hover { background: var(--accent); }
+
+        footer {
+            background: var(--primary);
+            color: white;
+            padding: 50px 5%;
+            text-align: center;
+        }
+        .footer-content a { color: var(--accent); text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">PK FURNITURE</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Premium Comfort</h1>
+        <p style="margin-bottom: 2rem; font-size: 1.1rem;">Affordable beds and furniture for your home.</p>
+    </section>
+
+    <section id="shop" class="section">
+        <h2>Latest Catalog</h2>
+        <div class="product-grid">
+            
+            <!-- Bed 4500 -->
+            <div class="card">
+                <img src="bed.jpg" alt="Bed 4500">
+                <h3>Premium Wooden Bed</h3>
+                <span class="price">KSh 4,500</span>
+                <a href="mailto:mugambiphylis11@://gmail.com: Premium Bed (KSh 4500)" class="buy-link">ORDER VIA EMAIL</a>
+            </div>
+
+            <!-- Bed 4300 -->
+            <div class="card">
+                <img src="https://images.unsplash.com" alt="Bed 4300">
+                <h3>Classic Bed Frame</h3>
+                <span class="price">KSh 4,300</span>
+                <a href="mailto:mugambiphylis11@://gmail.com: Classic Bed (KSh 4300)" class="buy-link">ORDER VIA EMAIL</a>
+            </div>
+
+            <!-- Bed 3500 -->
+            <div class="card">
+                <img src="Screenshot(7).png" alt="Bed 3500">
+                <h3>Standard Single Bed</h3>
+                <span class="price">KSh 3,500</span>
+                <a href="mailto:mugambiphylis11@://gmail.com: Standard Bed (KSh 3500)" class="buy-link">ORDER VIA EMAIL</a>
+            </div>
+
+            <!-- Kitchen Table -->
+            <div class="card">
+                <img src="https://images.unsplash.com" alt="Kitchen Table">
+                <h3>Standard Kitchen Table</h3>
+                <span class="price">KSh 1,500</span>
+                <a href="mailto:mugambiphylis11@://gmail.com: Kitchen Table (KSh 1500)" class="buy-link">ORDER VIA EMAIL</a>
+            </div>
+
+            <!-- Sofa -->
+            <div class="card">
+                <img src="https://images.unsplash.com" alt="Sofa">
+                <h3>Executive 3-Seater Sofa</h3>
+                <span class="price">KSh 45,000</span>
+                <a href="mailto:mugambiphylis11@://gmail.com: Executive Sofa" class="buy-link">ORDER VIA EMAIL</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <h3>Contact PK Furniture</h3>
+            <p><strong>Email:</strong> <a href="mailto:mugambiphylis11@gmail.com">mugambiphylis11@gmail.com</a></p>
+            <p style="margin-top: 20px; opacity: 0.6; font-size: 0.8rem;">
+                &copy; 2025 PK Furniture Kenya.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
